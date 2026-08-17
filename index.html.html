@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vakratunda Ganesh Utsav Mandal</title>
+
+<meta
+  name="description"
+  content="Vakratunda Ganesh Utsav Mandal — Ganpati Bappa Morya!"
+>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Teko:wght@400;500;600;700&display=swap');
+
+/* =========================
+   ROOT VARIABLES
+========================= */
+
+:root {
+  --bg: #100503;
+  --bg2: #1d0804;
+  --orange: #e58642;
+  --gold: #ffc857;
+  --cream: #fff2d2;
+  --muted: #c7a995;
+  --line: rgba(255, 200, 87, 0.18);
+}
+
+/* =========================
+   RESET
+========================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #4b1608 0,
+      #180704 38%,
+      #090302 100%
+    );
+
+  color: var(--cream);
+  font-family: 'Baloo 2', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Background texture */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.09;
+
+  background-image:
+    radial-gradient(#fff 1px, transparent 1px);
+
+  background-size: 5px 5px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  z-index: 50;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 6%;
+
+  background: rgba(12, 3, 2, 0.72);
+
+  backdrop-filter: blur(14px);
+
+  border-bottom: 1px solid var(--line);
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--gold);
+}
+
+.navlinks {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
+
+.navlinks a {
+  color: #ffe7c2;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navlinks a:hover {
+  color: var(--orange);
+}
+
+.menu {
+  display: none;
+
+  background: none;
+  border: 0;
+
+  color: white;
+
+  font-size: 28px;
+
+  cursor: pointer;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+  min-height: 100vh;
+
+  display: grid;
+  place-items: center;
+
+  text-align: center;
+
+  padding: 120px 20px 70px;
+
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+
+  position: absolute;
+
+  width: 600px;
+  height: 600px;
+
+  border-radius: 50%;
+
+  background: var(--orange);
+
+  filter: blur(150px);
+
+  opacity: 0.16;
+
+  z-index: -1;
+}
+
+.badge {
+  display: inline-block;
+
+  border: 1px solid rgba(255, 200, 87, 0.35);
+
+  border-radius: 999px;
+
+  padding: 7px 16px;
+
+  color: var(--gold);
+
+  letter-spacing: 2px;
+
+  font-size: 0.85rem;
+}
+
+h1 {
+  font-family: 'Teko', sans-serif;
+
+  font-size: clamp(5rem, 15vw, 11rem);
+
+  line-height: 0.8;
+
+  margin: 24px 0 10px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #fff3c5,
+      #ffb52e 55%,
+      #e85b0c
+    );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  color: transparent;
+}
+
+.tagline {
+  font-size: clamp(1.1rem, 3vw, 1.7rem);
+
+  color: #ffe1b7;
+}
+
+.hero-subtitle {
+  margin-top: 12px;
+
+  color: #bd9b88;
+
+  letter-spacing: 1px;
+}
+
+.cta {
+  display: inline-flex;
+
+  margin-top: 30px;
+
+  padding: 13px 28px;
+
+  border-radius: 999px;
+
+  text-decoration: none;
+
+  color: #210600;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffd36a,
+      #ff7315
+    );
+
+  font-weight: 800;
+
+  box-shadow:
+    0 10px 35px rgba(255, 110, 15, 0.25);
+
+  transition: 0.3s;
+}
+
+.cta:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 15px 40px rgba(255, 110, 15, 0.4);
+}
+
+/* =========================
+   COUNTDOWN
+========================= */
+
+.counter {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  flex-wrap: wrap;
+
+  margin-top: 35px;
+}
+
+.timebox {
+  min-width: 90px;
+
+  padding: 14px 12px;
+
+  border: 1px solid var(--line);
+
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.timebox b {
+  display: block;
+
+  font-family: 'Teko', sans-serif;
+
+  font-size: 2.4rem;
+
+  color: var(--gold);
+
+  line-height: 1;
+}
+
+.timebox span {
+  font-size: 0.75rem;
+
+  color: #c9a995;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section {
+  padding: 90px 7%;
+
+  max-width: 1250px;
+
+  margin: auto;
+}
+
+.section-title {
+  font-family: 'Teko', sans-serif;
+
+  font-size: 3.5rem;
+
+  color: var(--gold);
+
+  line-height: 1;
+
+  margin-bottom: 12px;
+}
+
+.section-sub {
+  color: var(--muted);
+
+  margin-bottom: 32px;
+
+  font-size: 1rem;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.cards {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 20px;
+}
+
+.card {
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 122, 24, 0.12),
+      rgba(255, 255, 255, 0.025)
+    );
+
+  border: 1px solid var(--line);
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  min-height: 180px;
+
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+
+  border-color:
+    rgba(255, 200, 87, 0.4);
+}
+
+.icon {
+  font-size: 2rem;
+
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: #ffd788;
+
+  font-size: 1.35rem;
+
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: #cdb7a9;
+
+  line-height: 1.7;
+}
+
+/* =========================
+   EVENTS
+========================= */
+
+.events {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 20px;
+}
+
+.event {
+  padding: 24px;
+
+  border-left:
+    3px solid var(--orange);
+
+  background:
+    rgba(255, 255, 255, 0.035);
+
+  border-radius:
+    0 18px 18px 0;
+
+  transition: 0.3s;
+}
+
+.event:hover {
+  transform: translateX(5px);
+
+  background:
+    rgba(255, 122, 24, 0.08);
+}
+
+.event strong {
+  color: var(--gold);
+
+  font-size: 1.1rem;
+}
+
+.event p {
+  color: #cdb7a9;
+
+  margin-top: 5px;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 18px;
+}
+
+.photo {
+  aspect-ratio: 1;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  border: 1px solid var(--line);
+
+  background:
+    linear-gradient(
+      145deg,
+      #3b1208,
+      #140604
+    );
+
+  position: relative;
+}
+
+.photo img {
+  width: 100%;
+
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition:
+    transform 0.5s ease;
+}
+
+.photo:hover img {
+  transform: scale(1.06);
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 25px;
+}
+
+.contactbox {
+  padding: 30px;
+
+  border: 1px solid var(--line);
+
+  border-radius: 24px;
+
+  background:
+    rgba(255, 255, 255, 0.035);
+}
+
+.contactbox h3 {
+  color: #ffd788;
+}
+
+.contactbox p {
+  color: #cdb7a9;
+
+  margin-top: 10px;
+}
+
+.contactbox a {
+  color: var(--gold);
+
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+.contactbox a:hover {
+  color: var(--orange);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  text-align: center;
+
+  padding: 35px 20px;
+
+  border-top:
+    1px solid var(--line);
+
+  color: #9d7c6d;
+}
+
+/* =========================
+   SCROLL ANIMATION
+========================= */
+
+.reveal {
+  opacity: 0;
+
+  transform:
+    translateY(25px);
+
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+
+  transform: none;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 800px) {
+
+  .navlinks {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .navlinks.open {
+    display: flex;
+
+    position: absolute;
+
+    top: 65px;
+
+    left: 0;
+    right: 0;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+    padding: 22px 7%;
+
+    background:
+      #120403;
+
+    border-bottom:
+      1px solid var(--line);
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .events {
+    grid-template-columns: 1fr;
+  }
+
+  .contact {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  h1 {
+    font-size:
+      clamp(4.5rem, 18vw, 8rem);
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 500px) {
+
+  nav {
+    padding:
+      14px 5%;
+  }
+
+  .logo {
+    font-size:
+      0.95rem;
+  }
+
+  .hero {
+    padding:
+      110px 15px 60px;
+  }
+
+  .hero::after {
+    width: 350px;
+    height: 350px;
+  }
+
+  h1 {
+    font-size:
+      clamp(4rem, 21vw, 6rem);
+  }
+
+  .tagline {
+    font-size: 1.1rem;
+  }
+
+  section {
+    padding:
+      70px 5%;
+  }
+
+  .section-title {
+    font-size:
+      3rem;
+  }
+
+  .gallery {
+    grid-template-columns:
+      1fr;
+  }
+
+  .timebox {
+    min-width: 72px;
+  }
+
+  .timebox b {
+    font-size:
+      2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<nav>
+
+  <div class="logo">
+    ॥ SHRI GANESHAYA NAMAH ॥
+  </div>
+
+  <button
+    class="menu"
+    id="menuButton"
+    aria-label="Open navigation menu"
+  >
+    ☰
+  </button>
+
+  <ul class="navlinks" id="navLinks">
+
+    <li>
+      <a href="#about">About Us</a>
+    </li>
+
+    <li>
+      <a href="#events">Events</a>
+    </li>
+
+    <li>
+      <a href="#gallery">Gallery</a>
+    </li>
+
+    <li>
+      <a href="#contact">Contact</a>
+    </li>
+
+  </ul>
+
+</nav>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<header class="hero">
+
+  <div>
+
+    <span class="badge">
+      GANESH FESTIVAL 2026
+    </span>
+
+    <h1>
+      VAKRATUNDA
+    </h1>
+
+    <p class="tagline">
+      GANESH UTSAV MANDAL
+    </p>
+
+    <p class="hero-subtitle">
+      TRADITION • DEVOTION • UNITY • SERVICE
+    </p>
+
+    <a
+      class="cta"
+      href="#events"
+    >
+      Events पाहा ↓
+    </a>
+
+
+    <!-- Countdown -->
+
+    <div
+      class="counter"
+      id="counter"
+    >
+
+      <div class="timebox">
+        <b id="days">00</b>
+        <span>DAYS</span>
+      </div>
+
+      <div class="timebox">
+        <b id="hours">00</b>
+        <span>HOURS</span>
+      </div>
+
+      <div class="timebox">
+        <b id="mins">00</b>
+        <span>MINUTES</span>
+      </div>
+
+      <div class="timebox">
+        <b id="secs">00</b>
+        <span>SECONDS</span>
+      </div>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section
+  id="about"
+  class="reveal"
+>
+
+  <div class="section-title">
+    About Us
+  </div>
+
+  <p class="section-sub">
+    A community dedicated to devotion,
+    culture and social service under
+    the blessings of Lord Ganesha.
+  </p>
+
+
+  <div class="cards">
+
+    <div class="card">
+
+      <div class="icon">
+        🙏
+      </div>
+
+      <h3>
+        Devotion
+      </h3>
+
+      <p>
+        गणरायाच्या चरणी श्रद्धा आणि
+        Devotionने गणेशोत्सव साजरा
+        करण्याचा आमचा संकल्प.
+      </p>
+
+    </div>
+
+
+    <div class="card">
+
+      <div class="icon">
+        🪔
+      </div>
+
+      <h3>
+        Tradition
+      </h3>
+
+      <p>
+        आपल्या संस्कृतीतील सुंदर
+        Tradition पुढच्या पिढीपर्यंत
+        पोहोचवण्याचा प्रयत्न.
+      </p>
+
+    </div>
+
+
+    <div class="card">
+
+      <div class="icon">
+        🤝
+      </div>
+
+      <h3>
+        Service
+      </h3>
+
+      <p>
+        उत्सवाबरोबरच समाजासाठी
+        उपयुक्त उपक्रम आणि Service
+        कार्यात सहभाग.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     EVENTS
+========================= -->
+
+<section
+  id="events"
+  class="reveal"
+>
+
+  <div class="section-title">
+    Events
+  </div>
+
+  <p class="section-sub">
+    यंदाच्या गणेशोत्सवातील प्रमुख Events —
+    
+  </p>
+
+
+  <div class="events">
+
+    <div class="event">
+
+      <strong>
+        Ganapati Agaman Sohala
+      </strong>
+
+      <p>
+       11 september
+      </p>
+
+    </div>
+   
+
+    <div class="event">
+
+      <strong>
+        Ganapati pranpratistapna 
+      </strong>
+
+      <p>
+        14 september 
+      </p>
+
+    </div>
+
+
+    <div class="event">
+
+      <strong>
+       Maha-Prasad
+      </strong>
+
+      <p>
+        for all devotees, on 15 september,12:00 pm 
+      </p>
+
+    </div>
+
+
+    <div class="event">
+
+      <strong>
+        GANAPATI VISARJAN SOHALA
+      </strong>
+
+      <p>
+         After 10 days
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="event">
+    <strong>
+      ganapati bappa morya
+    </strong>
+  </div>
+
+</section>
+
+
+<!-- =========================
+     GALLERY
+========================= -->
+
+<section
+  id="gallery"
+  class="reveal"
+>
+
+  <div class="section-title">
+    Gallery
+  </div>
+
+  <p class="section-sub">
+    Emotions captured in frames.
+  </p>
+
+
+  <div class="gallery">
+
+    <!-- Image 1 -->
+
+    <div class="photo">
+
+      <img
+        src="hd image.png"
+        alt="Ganpati Bappa"
+      >
+
+    </div>
+
+
+    <!-- Image 2 -->
+
+    <div class="photo">
+
+      <img
+        src="hd3.jpeg"
+        alt="Ganesh Utsav"
+      >
+
+    </div>
+
+
+    <!-- Image 3 -->
+
+    <div class="photo">
+
+      <img
+        src="hd2 .jpeg"
+        alt="Ganesh Festival"
+      >
+
+    </div>
+
+    <div>
+      <img
+      src="hd5.jpeg"
+      alt="old memory"
+      >
+      
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section
+  id="contact"
+  class="reveal"
+>
+
+  <div class="section-title">
+    Contact
+  </div>
+
+  <p class="section-sub">
+    मंडळाशी Contact साधण्यासाठी माहिती.
+  </p>
+
+
+  <div class="contact">
+
+    <!-- Address -->
+
+    <div class="contactbox">
+
+      <h3>
+        Mandal Address
+      </h3>
+
+      <p>
+        MAYUR TAKIJ ROAD, ANKALI
+      </p>
+
+    </div>
+
+
+    <!-- Contact -->
+
+    <div class="contactbox">
+
+      <h3>
+        Contact
+      </h3>
+
+      <p>
+        <a href="tel:+916362071747">
+          +91 6362071747
+        </a>
+      </p>
+
+      <p>
+        <a href="mailto:adityalohar1747@gmail.com">
+          adityalohar1747@gmail.com
+        </a>
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+  © 2026 VAKRATUNDA GANESH UTSAV MANDAL
+  • गणपती बाप्पा मोरया! 🙏
+
+</footer>
+
+
+<script>
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+const menuButton =
+  document.getElementById("menuButton");
+
+const navLinks =
+  document.getElementById("navLinks");
+
+menuButton.addEventListener(
+  "click",
+  function () {
+
+    navLinks.classList.toggle("open");
+
+  }
+);
+
+
+/* Close menu after clicking a link */
+
+document
+  .querySelectorAll(".navlinks a")
+  .forEach(function (link) {
+
+    link.addEventListener(
+      "click",
+      function () {
+
+        navLinks.classList.remove("open");
+
+      }
+    );
+
+  });
+
+
+/* =========================
+   COUNTDOWN TIMER
+========================= */
+
+/*
+   Ganesh Festival date:
+   14 September 2026
+*/
+
+const target =
+  new Date(
+    "2026-09-14T00:00:00+05:30"
+  );
+
+
+const daysElement =
+  document.getElementById("days");
+
+const hoursElement =
+  document.getElementById("hours");
+
+const minsElement =
+  document.getElementById("mins");
+
+const secsElement =
+  document.getElementById("secs");
+
+
+function tick() {
+
+  let diff =
+    Math.max(
+      0,
+      target.getTime() - Date.now()
+    );
+
+
+  const days =
+    Math.floor(
+      diff / 86400000
+    );
+
+  diff %= 86400000;
+
+
+  const hours =
+    Math.floor(
+      diff / 3600000
+    );
+
+  diff %= 3600000;
+
+
+  const mins =
+    Math.floor(
+      diff / 60000
+    );
+
+  diff %= 60000;
+
+
+  const secs =
+    Math.floor(
+      diff / 1000
+    );
+
+
+  daysElement.textContent =
+    String(days).padStart(2, "0");
+
+  hoursElement.textContent =
+    String(hours).padStart(2, "0");
+
+  minsElement.textContent =
+    String(mins).padStart(2, "0");
+
+  secsElement.textContent =
+    String(secs).padStart(2, "0");
+
+}
+
+
+tick();
+
+setInterval(
+  tick,
+  1000
+);
+
+
+/* =========================
+   SCROLL REVEAL
+========================= */
+
+const observer =
+  new IntersectionObserver(
+    function (entries) {
+
+      entries.forEach(
+        function (entry) {
+
+          if (
+            entry.isIntersecting
+          ) {
+
+            entry.target.classList.add(
+              "show"
+            );
+
+          }
+
+        }
+      );
+
+    },
+    {
+      threshold: 0.12
+    }
+  );
+
+
+document
+  .querySelectorAll(".reveal")
+  .forEach(
+    function (element) {
+
+      observer.observe(element);
+
+    }
+  );
+
+</script>
+
+</body>
+</html>\]
